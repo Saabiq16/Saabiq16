@@ -16,7 +16,7 @@
 
 🎓 Electronics & Communication Engineering Undergraduate at **College of Engineering Guindy (Anna University)**
 
-💻 Passionate about
+💻 Focused on
 
 - RTL Design
 - Computer Architecture
@@ -139,7 +139,6 @@ Worked on
 - Static Timing Analysis
 - Physical Design
 - Advanced SystemVerilog
-- UVM Fundamentals
 - Computer Architecture
 
 ---
