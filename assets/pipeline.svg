@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="RV32I 5-stage pipeline: IF, ID, EX, MEM, WB">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#7c4dff"/></linearGradient>
+    <style>
+      .bg{fill:#0d1117}
+      .st{fill:#111b2b;stroke:url(#g);stroke-width:2}
+      .t{font:700 22px 'Courier New',monospace;fill:#e6edf3;text-anchor:middle}
+      .s{font:12px 'Courier New',monospace;fill:#8b949e;text-anchor:middle}
+      .w{stroke:#00e5ff;stroke-width:2;stroke-dasharray:6 6;fill:none;animation:f 1s linear infinite}
+      .fw{stroke:#ff9100;stroke-width:1.5;stroke-dasharray:4 4;fill:none;animation:f 1.4s linear infinite}
+      @keyframes f{to{stroke-dashoffset:-24}}
+    </style>
+  </defs>
+  <rect class="bg" width="900" height="150" rx="12"/>
+  <g>
+    <rect class="st" x="30" y="30" width="130" height="64" rx="8"/><text class="t" x="95" y="62">IF</text><text class="s" x="95" y="82">fetch</text>
+    <rect class="st" x="205" y="30" width="130" height="64" rx="8"/><text class="t" x="270" y="62">ID</text><text class="s" x="270" y="82">decode</text>
+    <rect class="st" x="380" y="30" width="130" height="64" rx="8"/><text class="t" x="445" y="62">EX</text><text class="s" x="445" y="82">ALU / Booth-Wallace</text>
+    <rect class="st" x="555" y="30" width="130" height="64" rx="8"/><text class="t" x="620" y="62">MEM</text><text class="s" x="620" y="82">load / store</text>
+    <rect class="st" x="730" y="30" width="130" height="64" rx="8"/><text class="t" x="795" y="62">WB</text><text class="s" x="795" y="82">write back</text>
+  </g>
+  <path class="w" d="M160 62H205M335 62H380M510 62H555M685 62H730"/>
+  <path class="fw" d="M620 94V122H445V94M795 94V136H445"/>
+  <text class="s" x="700" y="118" text-anchor="middle">data forwarding</text>
+</svg>
