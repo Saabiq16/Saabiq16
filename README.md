@@ -9,7 +9,7 @@
 <br/>
 
 <a href="https://saabiq16.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-saabiq16.github.io%2Fportfolio-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
-<a href="https://saabiq16.github.io/portfolio/assets/Saabiq_UA_Resume_VLSI.pdf"><img src="https://img.shields.io/badge/Resume-PDF-7c4dff?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
+<a href="https://github.com/Saabiq16/Saabiq16/blob/main/resume/Saabiq_UA_Resume_VLSI.pdf"><img src="https://img.shields.io/badge/Resume-PDF-7c4dff?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
 <a href="https://www.linkedin.com/in/saabiq-ua"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:saabiqua16offcl@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
